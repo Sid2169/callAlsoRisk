@@ -1,0 +1,118 @@
+
+<style>
+body-equiv { font-family: var(--font-sans); }
+.rm-wrap { padding: 1rem 0; font-family: var(--font-sans); }
+.section-head { font-size: 11px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-text-tertiary); margin: 1.75rem 0 0.6rem; }
+.risk-row { display: grid; grid-template-columns: 180px 90px 90px 1fr; gap: 12px; align-items: start; padding: 9px 0; border-bottom: 0.5px solid var(--color-border-tertiary); font-size: 13px; }
+.risk-row:last-child { border-bottom: none; }
+.risk-name { color: var(--color-text-primary); font-weight: 500; line-height: 1.4; }
+.risk-sub { font-size: 11px; color: var(--color-text-secondary); font-weight: 400; }
+.pill { display: inline-block; font-size: 11px; font-weight: 500; padding: 3px 9px; border-radius: 100px; white-space: nowrap; }
+.p-critical { background: #FCEBEB; color: #A32D2D; }
+.p-high { background: #FAEEDA; color: #854F0B; }
+.p-moderate { background: #EAF3DE; color: #3B6D11; }
+.p-low { background: #E6F1FB; color: #185FA5; }
+.mitigation { color: var(--color-text-secondary); line-height: 1.5; font-size: 12px; }
+.col-labels { display: grid; grid-template-columns: 180px 90px 90px 1fr; gap: 12px; padding: 0 0 6px; font-size: 10px; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; color: var(--color-text-tertiary); border-bottom: 1px solid var(--color-border-secondary); }
+.warning-box { background: var(--color-background-secondary); border-left: 3px solid #E24B4A; border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0; padding: 10px 14px; margin-top: 1.5rem; font-size: 13px; color: var(--color-text-secondary); line-height: 1.6; }
+.warning-box strong { color: var(--color-text-primary); }
+</style>
+<div class="rm-wrap">
+
+<div class="section-head">Tier 1 — Existential risks</div>
+<div class="col-labels">
+  <span>Risk</span><span>Severity</span><span>Likelihood</span><span>Primary mitigation</span>
+</div>
+
+<div class="risk-row">
+  <div><div class="risk-name">Regulatory enforcement</div><div class="risk-sub">FTC / SEBI / CFTC</div></div>
+  <span class="pill p-critical">Existential</span>
+  <span class="pill p-high">High</span>
+  <div class="mitigation">Legal review before first post. Compliant marketing from day one. Zero earnings claims. No real-time market data (India). Retain specialist counsel ($1,500–3,000).</div>
+</div>
+
+<div class="risk-row">
+  <div><div class="risk-name">Payment processor termination</div><div class="risk-sub">Stripe / PayPal freeze</div></div>
+  <span class="pill p-critical">Existential</span>
+  <span class="pill p-moderate">Moderate</span>
+  <div class="mitigation">Keep dispute rate below 0.5%. Liberal refund policy. Secondary processor active (Paddle, PayPal). 90-day cash reserve equal to 3× monthly payout.</div>
+</div>
+
+<div class="risk-row">
+  <div><div class="risk-name">Primary platform ban</div><div class="risk-sub">Instagram account terminated</div></div>
+  <span class="pill p-critical">Existential</span>
+  <span class="pill p-moderate">Moderate</span>
+  <div class="mitigation">Multi-channel from month 1 (email, YouTube). Organic-only engagement. Instagram never exceeds 40% of audience acquisition. 2FA on all accounts.</div>
+</div>
+
+<div class="section-head">Tier 2 — Severe but recoverable</div>
+<div class="col-labels">
+  <span>Risk</span><span>Severity</span><span>Likelihood</span><span>Primary mitigation</span>
+</div>
+
+<div class="risk-row">
+  <div><div class="risk-name">Reputation collapse</div><div class="risk-sub">Viral takedown / press</div></div>
+  <span class="pill p-high">Severe</span>
+  <span class="pill p-high">High if lifestyle marketing</span>
+  <div class="mitigation">Brand identity built on technical rigor, not aspiration. Expectation alignment in all marketing. Public response protocol ready before you need it.</div>
+</div>
+
+<div class="risk-row">
+  <div><div class="risk-name">Chargeback / refund spiral</div><div class="risk-sub">20–28% refund rate at launch</div></div>
+  <span class="pill p-high">Severe</span>
+  <span class="pill p-high">High with aspirational marketing</span>
+  <div class="mitigation">Accurate sales page expectations. Liberal refund policy (reduce chargebacks). Completion support infrastructure. Monitor rate per launch cycle.</div>
+</div>
+
+<div class="risk-row">
+  <div><div class="risk-name">Shadowban / algo devaluation</div><div class="risk-sub">Suppressed reach without notice</div></div>
+  <span class="pill p-high">Severe</span>
+  <span class="pill p-high">High with pods/manipulation</span>
+  <div class="mitigation">Organic-only strategy. Track reach rate weekly (target >8%). Prioritize saves/shares in content design. Monitor with Not Just Analytics.</div>
+</div>
+
+<div class="risk-row">
+  <div><div class="risk-name">Testimonials / fake reviews</div><div class="risk-sub">FTC rule violation (Aug 2024)</div></div>
+  <span class="pill p-high">Severe</span>
+  <span class="pill p-moderate">Moderate</span>
+  <div class="mitigation">Typicality disclosure on all testimonials. Documented student permission. No compensation without explicit disclosure. No cherry-picking exceptional results.</div>
+</div>
+
+<div class="section-head">Tier 3 — Manageable with process</div>
+<div class="col-labels">
+  <span>Risk</span><span>Severity</span><span>Likelihood</span><span>Primary mitigation</span>
+</div>
+
+<div class="risk-row">
+  <div><div class="risk-name">Data breach / privacy</div><div class="risk-sub">GDPR, DPDP Act exposure</div></div>
+  <span class="pill p-moderate">Manageable</span>
+  <span class="pill p-low">Low-Moderate</span>
+  <div class="mitigation">Privacy policy (GDPR/DPDP compliant). Data minimization. 2FA everywhere. Reputable ESP (ConvertKit, Mailchimp). No self-hosted card storage.</div>
+</div>
+
+<div class="risk-row">
+  <div><div class="risk-name">Course content decay</div><div class="risk-sub">Outdated code / libraries</div></div>
+  <span class="pill p-moderate">Manageable</span>
+  <span class="pill p-high">High (1–2 year horizon)</span>
+  <div class="mitigation">Annual content review cycle. Budget 10–15% of course revenue for updates. Use stable libraries where possible. Version-pin code examples with dated disclaimers.</div>
+</div>
+
+<div class="risk-row">
+  <div><div class="risk-name">Operator bottleneck</div><div class="risk-sub">Key-person dependency</div></div>
+  <span class="pill p-moderate">Manageable</span>
+  <span class="pill p-moderate">Moderate</span>
+  <div class="mitigation">SOP documentation from month 4. 30-day content reserve. Part-time editor by month 6. Contractor agreements with IP assignment.</div>
+</div>
+
+<div class="risk-row">
+  <div><div class="risk-name">Ad account suspension</div><div class="risk-sub">Meta financial content flags</div></div>
+  <span class="pill p-moderate">Manageable</span>
+  <span class="pill p-moderate">Moderate</span>
+  <div class="mitigation">Educational-only ad creative (no financial outcomes). Retarget warm audiences first. Validate funnel organically before paid spend. Backup ad account via agency.</div>
+</div>
+
+<div class="warning-box">
+  <strong>The coupling problem.</strong> The most dangerous risk scenario is not any single tier-1 event — it is their interaction. Aggressive engagement tactics → shadowban → lower organic reach → pressure to run paid ads prematurely → ad account suspension (financial content flags) → higher reliance on aspirational marketing to convert cold traffic → FTC complaints filed → regulatory inquiry → Stripe reviews account → fund hold during investigation. Each step follows plausibly from the prior. This cascade is avoidable entirely by not starting the first chain link.
+</div>
+
+</div>
